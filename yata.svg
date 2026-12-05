@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffe9a8"/>
+      <stop offset="1" stop-color="#f6a53a"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2f45"/>
+      <stop offset="1" stop-color="#11131f"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="#f7efe0"/>
+  <circle cx="300" cy="300" r="250" fill="url(#sun)"/>
+  <circle cx="300" cy="300" r="250" fill="none" stroke="#d9822b" stroke-width="6"/>
+
+  <!-- tail -->
+  <path d="M170 380 L90 470 L150 455 L120 520 L200 440 Z" fill="#11131f"/>
+  <!-- far wing -->
+  <path d="M250 270 C170 190 110 170 70 120 C130 120 190 140 250 200 Z" fill="#1d2034"/>
+  <!-- body -->
+  <ellipse cx="300" cy="330" rx="125" ry="100" fill="url(#body)" transform="rotate(-18 300 330)"/>
+  <!-- near wing -->
+  <path d="M260 310 C200 240 150 190 90 170 C100 230 140 300 220 370 C250 390 290 380 300 350 Z" fill="#3a3f5e"/>
+  <path d="M230 320 C190 270 150 230 110 205 M250 345 C205 300 170 260 135 235" stroke="#1d2034" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- head -->
+  <circle cx="395" cy="235" r="62" fill="url(#body)"/>
+  <!-- beak -->
+  <path d="M440 220 L520 245 L442 262 Z" fill="#e8b04a"/>
+  <path d="M442 244 L520 245" stroke="#a9741f" stroke-width="3"/>
+  <!-- eye -->
+  <circle cx="412" cy="222" r="11" fill="#fff"/>
+  <circle cx="415" cy="222" r="6" fill="#c0392b"/>
+  <circle cx="417" cy="220" r="2" fill="#fff"/>
+  <!-- three legs -->
+  <g stroke="#e8b04a" stroke-width="9" stroke-linecap="round" fill="none">
+    <path d="M280 415 L262 480"/>
+    <path d="M320 420 L322 485"/>
+    <path d="M355 410 L385 475"/>
+  </g>
+  <g stroke="#e8b04a" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M262 480 L238 492 M262 480 L262 497 M262 480 L284 492"/>
+    <path d="M322 485 L298 497 M322 485 L322 502 M322 485 L346 497"/>
+    <path d="M385 475 L361 487 M385 475 L385 492 M385 475 L407 487"/>
+  </g>
+  <text x="300" y="568" font-family="serif" font-size="28" text-anchor="middle" fill="#7a4a12">ヤタ（八咫烏）</text>
+</svg>
